@@ -102,3 +102,13 @@
         title{
             font-family: 'Courier New', Courier, monospace;
         }
+         .hero-section {
+              background-color: 
+              padding: 80px 20px;
+              text-align: center;
+         }
+
+      .hero-section h1 {
+              color: #facc15; 
+              font-size: 2.5rem;
+         }
